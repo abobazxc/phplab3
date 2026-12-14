@@ -1,0 +1,17 @@
+:root { color-scheme: light; --bg: #f3f6fb; --card: #fff; --text: #192439; --border: #a0afc1; --accent: #164b94; --accent-text: #fff; }
+:root[data-theme="dark"] { color-scheme: dark; --bg: #141b29; --card: #212c3f; --text: #e7ecf8; --border: #889ab4; --accent: #93bbff; --accent-text: #141b29; }
+:root[data-accent="green"] { --accent: #187145; }
+:root[data-accent="violet"] { --accent: #66389d; }
+:root[data-theme="dark"][data-accent="green"] { --accent: #82e0ac; }
+:root[data-theme="dark"][data-accent="violet"] { --accent: #d2a9ff; }
+body { margin: 0; color: var(--text); background: var(--bg); font: 16px/1.55 system-ui, sans-serif; }
+main { max-width: 58rem; margin: 2rem auto; padding: 0 1rem; }
+h1, .identity { color: var(--accent); }
+h2 { margin: 0 0 .75rem; }
+.forms { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; align-items: start; }
+form { max-width: 28rem; padding: 1rem; background: var(--card); border: 1px solid var(--border); border-radius: .5rem; }
+.logout { margin-top: 1rem; padding: 0; border: 0; background: none; }
+label { display: block; margin: .55rem 0 .2rem; }
+input:not([type="hidden"]), select { display: block; padding: .4rem; width: 100%; box-sizing: border-box; border: 1px solid var(--border); border-radius: .2rem; font: inherit; }
+button { display: block; padding: .5rem .8rem; margin-top: 1rem; border: 0; border-radius: .25rem; color: var(--accent-text); background: var(--accent); font: inherit; cursor: pointer; }
+.message { padding: .6rem 1rem; border-left: .25rem solid var(--accent); background: var(--card); }
